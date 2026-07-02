@@ -1,0 +1,32 @@
+{
+  "mode": "checkpoint_sampling",
+  "image_size": 32,
+  "device": "cpu",
+  "seed": 7,
+  "cat_checkpoint": {
+    "path": "checkpoints\\cat_denoiser.pt",
+    "training_steps": 700,
+    "final_loss": 0.11354967951774597
+  },
+  "long_range_checkpoint": {
+    "path": "checkpoints\\paired_dots_local_denoiser.pt",
+    "training_steps": 700,
+    "final_loss": 0.019869090989232063
+  },
+  "near_range_checkpoint": {
+    "path": "checkpoints\\near_paired_dots_local_denoiser.pt",
+    "training_steps": 700,
+    "final_loss": 0.01413157768547535
+  },
+  "near_range": {
+    "paired_data_alignment_rate": 1.0,
+    "independent_local_baseline_alignment_rate": 0.201171875,
+    "local_diffusion_sample_alignment_rate": 0.890625
+  },
+  "long_range": {
+    "paired_data_alignment_rate": 1.0,
+    "independent_local_baseline_alignment_rate": 0.107421875,
+    "local_diffusion_sample_alignment_rate": 0.203125
+  },
+  "elapsed_seconds": 12.615129709243774
+}
